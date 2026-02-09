@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarti Lagad | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+transition:0.4s;
+}
+
+body.light{
+background:white;
+color:black;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:#020617;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+body.light header{
+background:#e2e8f0;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+body.light nav a{
+color:black;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.toggle{
+padding:6px 10px;
+border:none;
+border-radius:5px;
+background:#38bdf8;
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 8% 60px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:42px;
+color:#38bdf8;
+}
+
+.hero-text p{
+margin:15px 0;
+}
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+background:#38bdf8;
+color:black;
+border-radius:6px;
+text-decoration:none;
+margin-right:10px;
+}
+
+.hero img{
+width:230px;
+border-radius:50%;
+border:4px solid #38bdf8;
+}
+
+/* SECTIONS */
+section{
+padding:80px 8%;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+/* SKILLS */
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#020617;
+padding:15px;
+text-align:center;
+border-radius:8px;
+transition:0.3s;
+}
+
+.skill:hover{
+transform:scale(1.05);
+}
+
+body.light .skill{
+background:#e2e8f0;
+}
+
+/* PROJECTS */
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:#020617;
+padding:20px;
+border-radius:10px;
+}
+
+.project img{
+width:100%;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+.project a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+body.light .project{
+background:#e2e8f0;
+}
+
+/* CONTACT */
+.contact{
+max-width:500px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border-radius:5px;
+border:none;
+outline:none;
+}
+
+.contact button{
+width:100%;
+padding:10px;
+background:#38bdf8;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+}
+
+body.light footer{
+background:#e2e8f0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Aarti</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+</nav>
+<button class="toggle" onclick="toggleMode()">Mode</button>
+</header>
+
+<!-- HERO -->
+<div class="hero animate__animated animate__fadeIn">
+<div class="hero-text">
+<h1>Aarti Lagad</h1>
+<p>ENTC Engineer | IoT | Web Developer</p>
+
+<a href="Resume1.pdf" class="btn" download>Resume</a>
+<a href="https://github.com/Aartilagad981" class="btn">GitHub</a>
+</div>
+
+<img src="image.png" alt="Profile">
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p style="max-width:800px; margin:0 auto 40px; text-align:center;">
+        I am an Electronics and Telecommunication Engineering student with a
+        strong interest in software development, data analysis, and emerging
+        technologies. I enjoy working on practical projects and continuously
+        improving my technical and problem-solving skills.
+        <br><br>
+        <strong>Career Goal:</strong> To begin my professional career as a
+        technology professional where I can apply my skills, learn new
+        technologies, and contribute to innovative and impactful projects.
+    </p>
+
+    <!-- EDUCATION BOX INSIDE ABOUT -->
+<div style="display:flex; justify-content:center;">
+    <div class="project edu-box">
+        <h3>🎓 Bachelor of Engineering (B.E.)</h3>
+        <p>
+            <strong>Branch:</strong> Electronics & Telecommunication Engineering <br>
+            <strong>Institution:</strong> KJ College of Engineering and management Research <br>
+            <strong>University:</strong> Savitribai Phule Pune University <br>
+            <strong>Academic Year:</strong> 2022 – 2026 <br><br>
+
+            <strong>SGPA (Latest Semester):</strong> 8.80 <br>
+            
+        </p>
+    </div>
+</div>
+
+
+    </div>
+</section>
+
+
+    </div>
+</section>
+
+
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">SQL</div>
+<div class="skill">Arduino</div>
+<div class="skill">ESP32</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Smart Digital College Bell</h3>
+<p>An automated college bell system designed using Arduino to eliminate
+        manual bell operation. The system follows a predefined timetable,
+        triggers bells accurately for lectures, breaks, and special events,
+        and improves time management and operational efficiency in educational
+        institutions.</p>
+<a href="https://github.com/Aartilagad981/Smart-Digital-College-Bell-with-Timetable-Display">GitHub →</a>
+</div>
+
+<div class="project">
+    <h3>Netflix Movie Data Analysis</h3>
+    <p>
+        Data analysis project exploring Netflix movies and TV shows using
+        Python, Pandas, and data visualization techniques to identify trends,
+        genres, and content distribution.
+    </p>
+    <a href="https://github.com/Aartilagad981/Netflix-Movie-Data-Analysis">GitHub →</a>
+</div>
+
+<div class="project">
+    <h3>Airline Management System</h3>
+    <p>
+        Software-based system designed to manage airline operations such as
+        flight scheduling, passenger booking, ticket management, and
+        administrative control using database-driven architecture.
+    </p>
+    <a href="https://github.com/Aartilagad981/Airline-Management-System">GitHub →</a>
+</div>
+
+
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+    <h2>Certifications</h2>
+
+    <div class="projects">
+
+         <div class="project">
+            <h3>🗄️ SQL & Database Management</h3>
+            <p>
+                <strong>Platform:</strong> HackerRank <br>
+                <strong>Year:</strong> 2023 <br><br>
+
+                Gained practical knowledge of SQL queries, joins, subqueries,
+                database design, and data manipulation for software and
+                data-driven applications.
+            </p>
+            <a href="sql_basic certificate.pdf" target="_blank"> Certificate →</a>
+        </div>
+
+        <div class="project">
+    <h3>💼 SAP Advanced ABAP on BTP</h3>
+    <p>
+        <strong>Program:</strong> Code Unnati (SAP CSR Initiative) <br>
+        <strong>Platform:</strong> Edunet Foundation <br>
+        <strong>Year:</strong> 2024–2025 <br><br>
+
+        Completed advanced training in SAP ABAP on Business Technology Platform
+        (BTP) with exposure to Machine Learning, IoT, Deep Learning, and
+        Computer Vision for enterprise application development.
+    </p>
+    <a href="Aarti Lagad_SAP.pdf" target="_blank"> Certificate →</a>
+</div>
+
+
+        <div class="project">
+            <h3>🐍 Python for Data Science</h3>
+            <p>
+                <strong>Platform:</strong> Cisco <br>
+                <strong>Year:</strong> 2024 <br><br>
+
+                Learned Python programming, data analysis using Pandas and NumPy,
+                and basic data visualization techniques.
+            </p>
+            <a href="Intro to Data Science (Cisco).pdf" target="_blank"> Certificate →</a>
+        </div>
+
+         <div class="project">
+            <h3>🌐 Web Development (HTML, CSS, JavaScript)</h3>
+            <p>
+                <strong>Platform:</strong> Simplilearn <br>
+                <strong>Year:</strong> 2024 <br><br>
+
+                Hands-on experience in responsive web design, frontend
+                development, and JavaScript-based interactivity.
+            </p>
+            <a href="Simplilearn Web Development Certificate.pdf" target="_blank">Certificate →</a>
+        </div>
+
+
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+
+<form class="contact">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="4" placeholder="Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Aarti Lagad</p>
+</footer>
+
+<script>
+function toggleMode(){
+document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
